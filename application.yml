@@ -1,0 +1,36 @@
+server:
+  port: 2333
+  address: 0.0.0.0
+
+lavalink:
+  plugins:
+    - dependency: "dev.lavalink.youtube:youtube-plugin:1.16.0"
+      snapshot: false
+    - dependency: "com.github.topi314.lavasrc:lavasrc-plugin:4.0.0"
+      snapshot: false
+
+  server:
+    password: "pass123"
+    sources:
+      youtube: false        # you already use youtube-plugin
+      bandcamp: true
+      soundcloud: true
+      twitch: true
+      http: true
+      local: false
+
+  sources:
+    youtube: false        # you already use youtube-plugin
+    bandcamp: true
+    soundcloud: true
+    twitch: true
+    http: true
+    local: false
+
+lavasrc:
+  sources:
+    spotify: true
+  spotify:
+    clientId: "c00d103ad35b4a8ca8bc5a3fcb5e180b"
+    clientSecret: "5dbece4f422f423b8e84c66f884c0930"
+    countryCode: "IN"
